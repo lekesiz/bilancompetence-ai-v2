@@ -167,10 +167,10 @@ Copyright © 2025 Netz Informatique. Tous droits réservés.
 
 ## 📞 Support
 
-- **Email** : support@netz-informatique.fr
+- **Email** : contact@netzinformatique.fr
 - **GitHub** : https://github.com/conseil-maker/bilancompetence-ai-v2
 
 ---
 
-Développé avec ❤️ par [Netz Informatique](https://netz-informatique.fr)
+Développé avec ❤️ par [Netz Informatique](https://netzinformatique.fr)
 
